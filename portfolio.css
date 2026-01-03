@@ -1,0 +1,90 @@
+.body{
+    .young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+}
+.one{
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    margin: 20px;
+    display: block;
+    padding: 10px;
+
+}
+.description{
+    margin: 20px;
+
+}
+.two{
+    background-color: blueviolet;
+    color: black;
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    vertical-align: top;
+    margin: 20px;
+    padding: 10px;
+
+
+}
+.three{
+    background-color: orange;
+    color: black;
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    vertical-align: top;
+    margin: 20px;
+    padding: 10px;
+}
+.four{
+    background-color: black;
+    color: white;
+    margin: 20px;
+    padding: 10px;
+    display: block;
+}
+.class__button{
+    background-color: orange;
+    color: black;
+}
+.One{
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    margin: 20px;
+    display: block;
+    padding: 10px;
+}
+.class__button{
+    background-color: orange;
+}
+.Four{
+    background-color: black;
+    color: white;
+    margin: 20px;
+    padding: 10px;
+    display: block;
+}
+.contact{
+     margin: 20px;
+}
+.contact__input,.contact__text,.contact__submit{
+    margin-top: 15px;
+}
+.contact__input{
+    border: none;
+    border-bottom: solid black 1px;
+}
+.contact__text{
+    border: none;
+    border: solid black 1px;
+}
+.contact__submit{
+    background-color: orange;
+}
+
